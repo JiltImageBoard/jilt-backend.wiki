@@ -34,6 +34,7 @@ POST /boards/
 #### Example Result
 ```javascript
 {
-   "errors": 0
+	"errorCode": 0,
+	"errorMessage": ""
 }
 ```
