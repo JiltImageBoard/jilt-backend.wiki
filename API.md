@@ -2,7 +2,7 @@
 * [Parameters](API_parameters)
 
 ## Boards resource  
-* [Boards methods](API_boards)
+* [Add new board](API_add_board)
 
 ## Threads  
 * [Threads methods](API_threads)
