@@ -1,2 +1,2 @@
-Welcome to the jilt wiki!
-[API](/api)
+Welcome to the jilt wiki!  
+[API](api/)
