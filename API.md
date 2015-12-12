@@ -1,5 +1,3 @@
-# API 
-
 ## Listing
 1. [Parameters](#parameters)
 2. [Boards methods](#boards)
