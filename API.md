@@ -8,4 +8,7 @@
 * [Delete board](API_delete_board)
 
 ## Threads  
-* [Threads methods](API_threads)
+* [Add new thread](API_add_thread)
+* [Get thread](API_get_thread)
+* [Edit thread](API_edit_thread)
+* [Delete thread](API_delete_thread)
