@@ -1,0 +1,1 @@
+PUT /boards/{board_name}
