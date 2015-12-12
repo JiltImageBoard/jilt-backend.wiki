@@ -1,6 +1,5 @@
-## Listing
-1. [Parameters](API_parameters/)
-2. [Boards methods](#boards)
+* [Parameters](API_parameters/)
+* [Boards methods](#boards)
 
 ## Boards  <a name="boards"></a>
 
