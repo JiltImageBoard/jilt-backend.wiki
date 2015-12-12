@@ -4,6 +4,7 @@
 ## Boards resource  
 * [Add new board](API_add_board)
 * [Get board](API_get_board)
+* [Edit board](API_edit_board)
 
 ## Threads  
 * [Threads methods](API_threads)
