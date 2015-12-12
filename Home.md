@@ -1,4 +1,4 @@
-# API
+[desu](#test)# API
 
 ## Parameters  
 id - number of thread/post in existing board/thread  
@@ -8,4 +8,4 @@ board_name - name of the board, fore example `test`
 
 ### Get board:
 
-GET /boards/{board_name}
+GET /boards/{board_name} 
