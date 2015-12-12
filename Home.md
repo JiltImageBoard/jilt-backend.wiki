@@ -3,5 +3,5 @@
 ## Boards, threads and posts
 
 ### Get board:
-/board/get/{id}
-test
+GET /board/get/{id}
+returns `json:{}`
