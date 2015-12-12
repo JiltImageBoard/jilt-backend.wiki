@@ -1,0 +1,1 @@
+POST /boards/{board_name}/threads  
