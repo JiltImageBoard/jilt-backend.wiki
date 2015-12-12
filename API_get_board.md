@@ -1,0 +1,1 @@
+GET /boards/{board_name}  
