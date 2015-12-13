@@ -1,1 +1,29 @@
-GET /boards/{board_name}  
+#### Resource URL
+`GET /boards/{board_name}/page/{board_page}`
+
+#### Description
+  Get threads from the board 
+
+#### Resource information:  
+  Requires authentication: no  
+  Response formats: `JSON`
+
+#### Parameters
+
+| type     | required           | name                 | description      
+|----------|--------------------|----------------------|-------------
+| `string` | yes                | board_name           | Name of board
+| `string` | default:0          | board_page           | Page of board
+
+
+#### Example Request
+```javascript
+GET /boards/
+{
+   "board_name": "b",
+   "board_page": 2
+}
+```
+
+#### Example Result
+//TODO
