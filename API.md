@@ -1,8 +1,7 @@
-## Parameters and response errors
-* [Parameters](API_parameters)
+## Response errors
 * [Errors](API_errors)
 
-## Boards resource
+## Boards
 * [Add new board](API_add_board)
 * [Get board](API_get_board)
 * [Edit board](API_edit_board)
