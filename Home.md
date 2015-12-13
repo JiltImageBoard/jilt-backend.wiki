@@ -1,11 +1,11 @@
 ##[API](api/)  
-Public API
+Public API  
 Bla bla
 
 ##Other stuff
-Coming soon...
+Coming soon...  
 Bla bla
 
 ##And other stuff
-Coming soon...
+Coming soon...  
 Bla bla
