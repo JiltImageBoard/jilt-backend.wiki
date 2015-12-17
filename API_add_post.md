@@ -1,5 +1,5 @@
 #### Resource URL
-`POST /boards/:board_name/threads/:thread_id/posts`
+`POST /boards/{board_name}/threads/{thread_id}/posts`
 
 #### Description
   Adds post to thread. Need at least one image or message.
