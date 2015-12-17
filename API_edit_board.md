@@ -12,7 +12,6 @@
 
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
-| `string` | yes      | name                 | Name of new board
 | `string` | optional | description          | Description of a new board
 | `int`    | optional | max_board_pages      | Max number of pages that board can contain
 | `int`    | optional | max_threads_on_page  | Max number of threads that board page can contain
