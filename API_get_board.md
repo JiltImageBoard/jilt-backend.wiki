@@ -2,7 +2,7 @@
 `GET /boards/:board_name/page/:board_page`
 
 #### Description
-  Get threads from the board 
+  Gets threads from the board 
 
 #### Resource information:  
   Requires authentication: no  
