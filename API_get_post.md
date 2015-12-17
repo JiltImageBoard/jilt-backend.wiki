@@ -1,8 +1,8 @@
 #### Resource URL
-`POST /boards/{board_name}/threads/{thread_id}/posts`
+`GET /boards/{board_name}/threads/{thread_id}/posts/{post_num}`
 
 #### Description
-  Adds post to thread. Need at least one image or message.
+  Gets post by board name, thread id and post number
   
 #### Resource information:  
   Requires authentication: no  
@@ -14,15 +14,8 @@
 |----------|----------|----------------------|-------------
 | `string` | required | board_name           | Author name
 | `int`    | required | thread_id            | Thread id
+| `int`    | required | post_num             | Post number
 
-#### Post parameters
-
-| type     | required | name                 | description      
-|----------|----------|----------------------|-------------
-| `string` | optional | name                 | Author name
-| `string` | optional | message              | Message
-| `string` | optional | subject              | Subject of the message
-| `array`  | optional | images               | Images
 
 
 
