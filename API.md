@@ -2,13 +2,13 @@
 * [Errors](API_errors)
 
 ## Boards
-* [Add board](API_add_board)
-* [Get board](API_get_board)
-* [Edit board](API_edit_board)
-* [Delete board](API_delete_board)
+* [POST /boards/](API_add_board)
+* [GET /boards/:board_name/pages/:page_num](API_get_board)
+* [POST /boards/:board_name](API_edit_board)
+* [DELETE /boards/:board_name](API_delete_board)
 
 ## Threads
-* [Add new thread](API_add_thread)
-* [Get thread](API_get_thread)
-* [Edit thread](API_edit_thread)
-* [Delete thread](API_delete_thread)
+* [POST /boards/:board_name/threads](API_add_thread)
+* [GET /boards/:board_name/threads/:thread_id](API_get_thread)
+* [POST /boards/:board_name/threads/:thread_id/edit](API_edit_thread)
+* [DELETE /boards/:board_name/threads/:thread_id](API_delete_thread)
