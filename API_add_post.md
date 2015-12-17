@@ -8,14 +8,21 @@
   Requires authentication: no  
   Response formats: `JSON`
 
-#### Parameters
+#### Url parameters
 
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
-| `string` | optional | name                 | author name
-| `string` | optional | message              | message
-| `string` | optional | subject              | subject of the message
-| `array`  | optional | imagtes              | post images
+| `string` | required | board_name           | Author name
+| `int`    | required | thread_id            | Thread id
+
+#### Post parameters
+
+| type     | required | name                 | description      
+|----------|----------|----------------------|-------------
+| `string` | optional | name                 | Author name
+| `string` | optional | message              | Message
+| `string` | optional | subject              | Subject of the message
+| `array`  | optional | images               | Images
 
 
 
