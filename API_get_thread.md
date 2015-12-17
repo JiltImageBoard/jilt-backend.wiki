@@ -1,5 +1,5 @@
 #### Resource URL
-GET /boards/{board_name}/threads/{thread_id}  
+`GET /boards/:board_name/threads/:thread_id`
 
 #### Description
   Gets thread by id and board name
