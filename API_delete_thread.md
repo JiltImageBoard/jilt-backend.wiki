@@ -8,7 +8,7 @@
   Requires authentication: yes  
   Response formats: `JSON`
 
-#### Parameters
+#### Url parameters
 
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
