@@ -1,5 +1,5 @@
 #### Resource URL
-POST /boards/{board_name}/threads/{thread_id}/edit
+`PUT /boards/:board_name/threads/:thread_id/edit`
 
 #### Descriptio
   Edits thread if editor authorized or thread posted by editor
