@@ -8,6 +8,13 @@
   Requires authentication: optional  
   Response formats: `JSON`
 
+#### Url parameters
+
+| type     | required | name                 | description      
+|----------|----------|----------------------|-------------
+| `string` | required | board_name           | Board name
+| `int`    | required | thread_id            | Thread id
+
 #### Put parameters
 
 | type     | required | name                 | description      
