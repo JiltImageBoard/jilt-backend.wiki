@@ -8,11 +8,18 @@
   Requires authentication: yes  
   Response formats: `JSON`
 
-#### Parameters
+#### Url parameters
 
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
-| `string` | optional | description          | Description of a new board
+| `string` | required | board_name           | Board name
+
+#### Put parameters
+
+| type     | required | name                 | description      
+|----------|----------|----------------------|-------------
+| `string` | optional | name                 | New board name
+| `string` | optional | description          | New board description
 | `int`    | optional | max_board_pages      | Max number of pages that board can contain
 | `int`    | optional | max_threads_on_page  | Max number of threads that board page can contain
 | `int`    | optional | min_file_size        | Min file size in bytes
