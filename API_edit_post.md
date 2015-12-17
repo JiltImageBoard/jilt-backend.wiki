@@ -1,11 +1,11 @@
 #### Resource URL
-`POST /boards/{board_name}/threads/{thread_id}/posts`
+`PUT /boards/{board_name}/threads/{thread_id}/posts/{post_num}`
 
 #### Description
-  Adds post to thread. Need at least one image or message.
+  Edits post by board name, thread id and post number if this post added by editor, or editor has rights for it.
   
 #### Resource information:  
-  Requires authentication: no  
+  Requires authentication: yes  
   Response formats: `JSON`
 
 #### Url parameters
@@ -14,8 +14,9 @@
 |----------|----------|----------------------|-------------
 | `string` | required | board_name           | Author name
 | `int`    | required | thread_id            | Thread id
+| `int`    | required | post_num             | Post number
 
-#### Post parameters
+#### Put parameters
 
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
