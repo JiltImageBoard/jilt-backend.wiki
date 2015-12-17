@@ -10,7 +10,7 @@
 ## Threads
 * [POST /boards/{board_name}/threads](API_add_thread)
 * [GET /boards/{board_name}/threads/{thread_id}](API_get_thread)
-* [PUT /boards/{board_name}/threads/{thread_id}/](API_edit_thread)
+* [PUT /boards/{board_name}/threads/{thread_id}](API_edit_thread)
 * [DELETE /boards/{board_name}/threads/{thread_id}](API_delete_thread)
 
 ## Posts
