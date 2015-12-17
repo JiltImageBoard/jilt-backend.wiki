@@ -12,3 +12,6 @@
 * [GET /boards/:board_name/threads/:thread_id](API_get_thread)
 * [PUT /boards/:board_name/threads/:thread_id/](API_edit_thread)
 * [DELETE /boards/:board_name/threads/:thread_id](API_delete_thread)
+
+## Posts
+* [POST /boards/:board_name/threads/:thread_id/posts](API_add_post)
