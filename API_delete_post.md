@@ -1,11 +1,11 @@
 #### Resource URL
-`POST /boards/{board_name}/threads/{thread_id}/posts`
+`DELETE /boards/{board_name}/threads/{thread_id}/posts/{post_num}`
 
 #### Description
-  Adds post to thread. Need at least one image or message.
+  Deletes post if it's added by user or he has rights for it.
   
 #### Resource information:  
-  Requires authentication: no  
+  Requires authentication: yes
   Response formats: `JSON`
 
 #### Url parameters
@@ -14,16 +14,7 @@
 |----------|----------|----------------------|-------------
 | `string` | required | board_name           | Author name
 | `int`    | required | thread_id            | Thread id
-
-#### Post parameters
-
-| type     | required | name                 | description      
-|----------|----------|----------------------|-------------
-| `string` | optional | name                 | Author name
-| `string` | optional | message              | Message
-| `string` | optional | subject              | Subject of the message
-| `array`  | optional | images               | Images
-
+| `int`    | required | post number          | Post number
 
 
 
