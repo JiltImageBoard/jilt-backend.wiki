@@ -8,15 +8,20 @@ POST /boards/:board_name/threads
   Requires authentication: no  
   Response formats: `JSON`
 
-#### Parameters
+#### Url parameters
 
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
-| `string` | optional | name                 | username
-| `string` | optional | message              | thread message
-| `string` | optional | subject              | thread subject
-| `string` | optional | message              | thread message
-| `array`  | optional | images               | thread images
+| `string` | required | board_name           | Board name
+
+#### Post parameters
+
+| type     | required | name                 | description      
+|----------|----------|----------------------|-------------
+| `string` | optional | name                 | Author name
+| `string` | optional | message              | Thread message
+| `string` | optional | subject              | Thread subject
+| `array`  | optional | images               | Thread images
 
 #### Example Request
 ```javascript
