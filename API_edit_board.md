@@ -1,5 +1,5 @@
 #### Resource URL
-`PUT /boards/:board_name`
+`PUT /boards/{board_name}`
 
 #### Description
   Edits board replacing its settings using passed parameters
