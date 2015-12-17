@@ -13,7 +13,7 @@
 | type     | required           | name                 | description      
 |----------|--------------------|----------------------|-------------
 | `string` | yes                | board_name           | Name of board
-| `string` | default:0          | board_page           | Page of board
+| `int`    | default:0          | page_num             | Page number
 
 
 #### Example Request
