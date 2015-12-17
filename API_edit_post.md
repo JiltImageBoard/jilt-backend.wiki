@@ -2,7 +2,7 @@
 `PUT /boards/{board_name}/threads/{thread_id}/posts/{post_num}`
 
 #### Description
-  Edits post by board name, thread id and post number if this post added by editor, or editor has rights for it.
+  Edits post by board name, thread id and post number if it's added by user, or he has rights for it.
   
 #### Resource information:  
   Requires authentication: yes  
