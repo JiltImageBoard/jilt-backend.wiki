@@ -1,23 +1,21 @@
 #### Resource URL
-`PUT /boards/:board_name/threads/:thread_id/edit`
+`PUT /boards/:board_name/threads/:thread_id`
 
-#### Descriptio
-  Edits thread if editor authorized or thread posted by editor
+#### Description
+  Edits thread if editor authorized or thread is posted by editor.
 
 #### Resource information:  
   Requires authentication: optional  
   Response formats: `JSON`
 
-#### Parameters
+#### Put parameters
 
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
-| `string` | optional | name                 | username
-| `string` | optional | tripcode             | tripcode
-| `string` | optional | message              | thread message
-| `string` | optional | subject              | thread subject
-| `string` | optional | message              | thread message
-| `array`  | optional | images               | thread images
+| `string` | optional | name                 | Author name
+| `string` | optional | subject              | Thread subject
+| `string` | optional | message              | Thread message
+| `array`  | optional | images               | Thread images
 
 
 
