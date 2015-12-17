@@ -1,5 +1,5 @@
 #### Resource URL
-POST /boards/:board_name/threads 
+`POST /boards/{board_name}/threads`
 
 #### Description
   Adds thread to specific board. Needs at least one image or text
