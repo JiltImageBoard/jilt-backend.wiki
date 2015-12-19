@@ -23,15 +23,12 @@
 ## Control panel
 * [POST /control-panel/login](API_cp_login)
 * [POST /control-panel/logout](API_cp_logout)
-* [PUT /control-panel/account/](API_cp_account_edit)
 
-### Users
+#### Users
 * [POST /control-panel/users](API_post_cp_user)
 * [GET /control-panel/users/{id}](API_get_cp_user)
 * [GET /control-panel/users](API_get_cp_users)
 * [PUT /control-panel/users/{id}](API_edit_cp_user)
-* [DELETE /control-panel/users/{id}](API_delete_cp_user)  
-
-#### Users rights
+* [DELETE /control-panel/users/{id}](API_delete_cp_user)
 * [GET /control-panel/users/{id}/rights](API_get_cp_user_rights) 
 * [PUT /control-panel/users/{id}/rights](API_edit_cp_user_rights)
