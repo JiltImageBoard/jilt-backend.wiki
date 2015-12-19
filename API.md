@@ -31,6 +31,7 @@
 * [GET /control-panel/users](API_get_cp_users)
 * [PUT /control-panel/users/{id}](API_edit_cp_user)
 * [DELETE /control-panel/users/{id}](API_delete_cp_user)  
+
 #### Users rights
 * [GET /control-panel/users/{id}/rights](API_get_cp_user_rights) 
 * [PUT /control-panel/users/{id}/rights](API_edit_cp_user_rights)
