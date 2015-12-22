@@ -1,10 +1,8 @@
 ##[API](api/)  
-Public API  
-Bla bla
+[Public API](api/)  
 
-##Other stuff
-Coming soon...  
-Bla bla
+##Database tables
+[Tables](table/)
 
 ##And other stuff
 Coming soon...  
