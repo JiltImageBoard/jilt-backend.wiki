@@ -34,7 +34,7 @@ POST /boards/{board_name}/threads/{thread_id}/edit
 {
    "board_name": "b",
    "tripcode": "#",
-   "message": "desu desu desu desu desu desu desu desu",
+   "message": "desu desu desu",
    "subject": "Desu thread",
    ""
 }
