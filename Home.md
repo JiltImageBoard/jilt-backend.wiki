@@ -1,4 +1,4 @@
-##[API](api/)  
+##API  
 [Public API](api/)  
 
 ##Database tables
