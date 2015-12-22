@@ -30,7 +30,7 @@
 
 #### Example Request
 ```javascript
-POST /boards/:board_name/threads/:thread_id/posts
+POST /boards/{board_name}/threads/{thread_id}/posts
 {
    "board_name": "b",
    "thread_id": "123",
