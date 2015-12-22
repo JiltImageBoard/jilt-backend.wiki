@@ -2,7 +2,7 @@
 [Public API](api/)  
 
 ##Database tables
-[Tables](table/)
+[Tables](tables/)
 
 ##And other stuff
 Coming soon...  
