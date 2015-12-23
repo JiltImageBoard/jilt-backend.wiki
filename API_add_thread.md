@@ -22,6 +22,7 @@
 | `string` | optional | message              | Thread message
 | `string` | optional | subject              | Thread subject
 | `array`  | optional | images               | Thread images
+| `bool`   | optional | is_chat              | Is chat?
 
 #### Example Request
 ```javascript
