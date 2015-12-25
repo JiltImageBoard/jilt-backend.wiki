@@ -27,7 +27,6 @@
 
 
 ## Control panel
-* [GET /control-panel/users/{id}/board-rights](API_cp_users_get_board_rights)
 
 #### Authentication
 * [POST /control-panel/login](API_cp_login)
