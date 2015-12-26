@@ -46,7 +46,7 @@
 
 #### Board and chat rights
 * [GET /control-panel/users/{id}/rights](API_cp_get_user_rights) //получает массив прав пользователя на борду
-* [PUT /control-panel/users/{id}/rights](APt_cp_edit_user_rights)
+* [PUT /control-panel/users/{id}/rights](API_cp_edit_user_rights)
 
 #### Boards settings
 * [GET /control-panel/boards/{id}/settings](API_cp_get_board_settings)
