@@ -12,7 +12,7 @@
 #### Url parameters
 | type     | required | name                              | description      
 |----------|----------|-----------------------------------|-------------
-| `string` | yes      | id                                | Id
+| `int` | yes      | id                                | Id
 
 
 #### Example Request
