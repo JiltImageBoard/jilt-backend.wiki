@@ -36,8 +36,8 @@
 
 #### Users
 * [POST /control-panel/users](API_cp_post_user)
-* [GET /control-panel/users/{id}](API_cp_get_user)
 * [GET /control-panel/users](API_cp_get_users)
+* [GET /control-panel/users/{id}](API_cp_get_user)
 * [PUT /control-panel/users/{id}](API_cp_edit_user)
 * [DELETE /control-panel/users/{id}](API_cp_delete_user)
 * [GET /control-panel/users/{id}/cp-rights](API_cp_get_user_cp_rights) //получает права пользователя для CP
