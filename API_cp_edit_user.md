@@ -14,7 +14,7 @@
 |----------|----------|-----------------------------------|-------------
 | `int` | yes      | id                                | Id
 
-#### Post parameters
+#### Put parameters
 | type     | required | name                              | description      
 |----------|----------|-----------------------------------|-------------
 | `string` | optional | username                          | new username
