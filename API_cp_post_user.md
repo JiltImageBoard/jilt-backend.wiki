@@ -14,7 +14,7 @@
 |----------|----------|-----------------------------------|-------------
 | `string` | yes      | username                          | Old password
 | `string` | yes      | password                          | New password
-| `string` | yes      | email                             | New password
+| `string` | yes      | email                             | Email
 
 
 #### Example Request
