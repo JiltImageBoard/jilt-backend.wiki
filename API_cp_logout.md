@@ -2,7 +2,7 @@
 `POST /control-panel/logout`
 
 #### Description
-  Performs a logout, clearing auth data for curr session
+  Performs a logout, clearing auth data for current session
   
 #### Resource information:  
   Requires authentication: yes  
