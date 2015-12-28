@@ -2,46 +2,41 @@
 `PUT /boards/{board_name}/threads/{thread_id}/posts/{post_num}`
 
 #### Description
-  Edits post by board name, thread id and post number if it's added by user, or he has rights for it.
+  Edits post if editor authorized or post is posted by editor.
   
 #### Resource information:  
-  Requires authentication: yes  
+  Requires authentication: optional  
   Response formats: `JSON`
 
 #### Url parameters
-
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
-| `string` | required | board_name           | Author name
+| `string` | required | board_name           | Board name
 | `int`    | required | thread_id            | Thread id
 | `int`    | required | post_num             | Post number
 
 #### Put parameters
-
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
-| `string` | optional | name                 | Author name
+| `string` | optional | name                 | Poster name
 | `string` | optional | message              | Message
-| `string` | optional | subject              | Subject of the message
+| `string` | optional | subject              | Subject
 | `array`  | optional | images               | Images
-
-
-
 
 
 #### Example Request
 ```javascript
-POST /boards/{board_name}/threads/{thread_id}/posts
+PUT /boards/test/threads/123/posts/55
 {
-   "board_name": "b",
-   "thread_id": "123",
+  "message": "Edited message",
+  "subject": "Edited subject"
 }
 ```
 
 #### Example Result
 ```javascript
 {
-    "errorCode": 0,
-    "errorMessage": ""  
+  "errorCode": 0,
+  "errorMessage": ""  
 }
 ```
