@@ -22,5 +22,5 @@ GET /boards/test/threads/123
 
 #### Example Result
 ```javascript
-//TODo
+//TODO
 ```
