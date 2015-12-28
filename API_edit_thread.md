@@ -25,7 +25,7 @@
 
 #### Example Request
 ```javascript
-POST /boards/test/threads/123/edit
+PUT /boards/test/threads/123/edit
 {
   "message": "Edited message",
   "subject": "Edited subject"
