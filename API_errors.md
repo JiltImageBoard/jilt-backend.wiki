@@ -14,8 +14,7 @@ type: `string|array`
 ```javascript
 {
   "errorCode": 1,
-    "errorMessage": "You need to login",
-    
+  "errorMessage": "You need to login",
 }
 ```
 
