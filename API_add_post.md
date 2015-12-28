@@ -9,31 +9,26 @@
   Response formats: `JSON`
 
 #### Url parameters
-
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
-| `string` | required | board_name           | Author name
+| `string` | required | board_name           | Board name
 | `int`    | required | thread_id            | Thread id
 
 #### Post parameters
-
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
-| `string` | optional | name                 | Author name
+| `string` | optional | name                 | Poster name
 | `string` | optional | message              | Message
-| `string` | optional | subject              | Subject of the message
+| `string` | optional | subject              | Subject
 | `array`  | optional | images               | Images
-
-
-
 
 
 #### Example Request
 ```javascript
-POST /boards/{board_name}/threads/{thread_id}/posts
+POST /boards/test/threads/123/posts
 {
-   "board_name": "b",
-   "thread_id": "123",
+  "name": "Anon",
+  "message": "Example message"
 }
 ```
 
@@ -41,6 +36,6 @@ POST /boards/{board_name}/threads/{thread_id}/posts
 ```javascript
 {
     "errorCode": 0,
-    "errorMessage": ""  
+    "errorMessage": ""
 }
 ```
