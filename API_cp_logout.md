@@ -2,7 +2,7 @@
 `POST /control-panel/logout`
 
 #### Description
-  Performs a logout, clearing auth data for current session
+  Clearing auth data for current session
   
 #### Resource information:  
   Requires authentication: yes  
@@ -10,15 +10,13 @@
 
 #### Example Request
 ```javascript
-`POST /control-panel/login`
-{
-}
+`POST /control-panel/logout`
 ```
 
 #### Example Result
 ```javascript
 {
-    "errorCode": 0,
-    "errorMessage": ""  
+  "errorCode": 0,
+  "errorMessage": ""  
 }
 ```
