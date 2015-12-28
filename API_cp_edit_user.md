@@ -6,37 +6,35 @@
   
 #### Resource information:  
   Requires authentication: yes  
-  Response formats: `JSON`  
-  
+  Response formats: `JSON`
   
 #### Url parameters
 | type     | required | name                              | description      
 |----------|----------|-----------------------------------|-------------
-| `int` | yes      | id                                | Id
+| `int`    | yes      | id                                | Id
 
 #### Put parameters
 | type     | required | name                              | description      
 |----------|----------|-----------------------------------|-------------
-| `string` | optional | username                          | new username
-| `string` | optional | password                          | new password
-| `string` | optional | email                             | new email
-
+| `string` | optional | username                          | New username
+| `string` | optional | password                          | New password
+| `string` | optional | email                             | New email
 
 
 #### Example Request
 ```javascript
-`PUT /control-panel/users/{id}`
+PUT /control-panel/users/5
 {
-    "username": "admin",
-    "password": "admin",
-    "email": "admin@example.com"
+  "username": "admin_edited",
+  "password": "admin_edited",
+  "email": "admin_edited@example.com"
 }
 ```
 
 #### Example Result
 ```javascript
 {
-    "errorCode": 0,
-    "errorMessage": ""  
+  "errorCode": 0,
+  "errorMessage": ""  
 }
 ```
