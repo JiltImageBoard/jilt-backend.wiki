@@ -6,8 +6,7 @@
   
 #### Resource information:  
   Requires authentication: yes  
-  Response formats: `JSON`  
-  
+  Response formats: `JSON`
   
 #### Url parameters
 | type     | required | name                              | description      
@@ -21,12 +20,13 @@
 | `bool`   | optional | can_delete_boards                 | Can this user delete boards?
 | `bool`   | optional | is_admin                          | This user is admin?
 
+
 #### Example Request
 ```javascript
-PUT /control-panel/users/{id}/cp-rights
+PUT /control-panel/users/5/cp-rights
 {
-  "can_create_boards": false,
-  "can_delete_boards": false,
+  "can_create_boards": true,
+  "can_delete_boards": true,
   "is_admin": false
 }
 ```
@@ -34,7 +34,7 @@ PUT /control-panel/users/{id}/cp-rights
 #### Example Result
 ```javascript
 {
-    "errorCode": 0,
-    "errorMessage": ""  
+  "errorCode": 0,
+  "errorMessage": ""  
 }
 ```
