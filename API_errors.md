@@ -21,11 +21,11 @@ type: `string|array`
 ```javascript
 {
   "errorCode": 3,
-	"errorMessage": {
-	"BanReason": "Reason",
-      "BanMessage": "Message",
-      "BanDate": "22:22:22 2017/05/05",
-      "BannedBy": "Admin"
+  "errorMessage": {
+    "BanReason": "Reason",
+    "BanMessage": "Message",
+    "BanDate": "22:22:22 2017/05/05",
+    "BannedBy": "Admin"
     }
 }
 ```
