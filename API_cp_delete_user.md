@@ -8,22 +8,21 @@
   Requires authentication: yes  
   Response formats: `JSON`  
   
-  
 #### Url parameters
 | type     | required | name                              | description      
 |----------|----------|-----------------------------------|-------------
-| `int` | yes      | id                                | Id
+| `int`    | yes      | id                                | Id
 
 
 #### Example Request
 ```javascript
-`DELETE /control-panel/users/{id}`
+DELETE /control-panel/users/5
 ```
 
 #### Example Result
 ```javascript
 {
-    "errorCode": 0,
-    "errorMessage": ""  
+  "errorCode": 0,
+  "errorMessage": ""  
 }
 ```
