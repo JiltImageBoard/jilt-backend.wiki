@@ -2,7 +2,7 @@
 `PUT /control-panel/users/{id}/rights`
 
 #### Description
-  Edits user rights for board.
+  Edits user rights for board
   
 #### Resource information:  
   Requires authentication: yes  
