@@ -10,7 +10,6 @@
 
 
 #### Url parameters
-
 | type     | required           | name                 | description      
 |----------|--------------------|----------------------|-------------
 | `string` | yes                | board_name           | Name of board
