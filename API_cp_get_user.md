@@ -2,7 +2,7 @@
 `GET /control-panel/users/{id}`
 
 #### Description
-  Gets user by id.
+  Gets user by id
   
 #### Resource information:  
   Requires authentication: yes  
