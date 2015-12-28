@@ -34,7 +34,7 @@ PUT /boards/test
 {
   "name": "test",
   "description": "Test board",
-  "max_board_pages: 100,
+  "max_board_pages": 100,
   "max_threads_on_page": 5,
   "min_file_size": 1,
   "max_file_size": 1000,
