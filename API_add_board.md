@@ -9,7 +9,6 @@
   Response formats: `JSON`
 
 #### Post parameters
-
 | type     | required           | name                 | description      
 |----------|--------------------|----------------------|-------------
 | `string` | yes                | name                 | Name of new board
