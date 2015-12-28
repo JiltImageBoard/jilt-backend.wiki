@@ -9,41 +9,33 @@
   Response formats: `JSON`
 
 #### Url parameters
-
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
 | `string` | required | board_name           | Board name
 | `int`    | required | thread_id            | Thread id
 
 #### Put parameters
-
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
-| `string` | optional | name                 | Author name
+| `string` | optional | name                 | Poster name
 | `string` | optional | subject              | Thread subject
 | `string` | optional | message              | Thread message
 | `array`  | optional | images               | Thread images
 
 
-
-
-
 #### Example Request
 ```javascript
-POST /boards/{board_name}/threads/{thread_id}/edit
+POST /boards/test/threads/123/edit
 {
-   "board_name": "b",
-   "tripcode": "#",
-   "message": "desu desu desu",
-   "subject": "Desu thread",
-   ""
+  "message": "Edited message",
+  "subject": "Edited subject"
 }
 ```
 
 #### Example Result
 ```javascript
 {
-    "errorCode": 0,
-    "errorMessage": ""  
+  "errorCode": 0,
+  "errorMessage": ""  
 }
 ```
