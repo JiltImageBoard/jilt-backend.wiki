@@ -5,9 +5,8 @@
   Gets user by id.
   
 #### Resource information:  
-  Requires authentication: yes
-  Response formats: `JSON`  
-  
+  Requires authentication: yes  
+  Response formats: `JSON`
   
 #### Url parameters
 | type     | required | name                              | description      
@@ -17,7 +16,7 @@
 
 #### Example Request
 ```javascript
-`GET /control-panel/users/5`
+GET /control-panel/users/5
 ```
 
 #### Example Result
