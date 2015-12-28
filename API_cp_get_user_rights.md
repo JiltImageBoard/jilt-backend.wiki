@@ -8,7 +8,6 @@
   Requires authentication: yes  
   Response formats: `JSON`  
   
-  
 #### Url parameters
 | type     | required | name                              | description      
 |----------|----------|-----------------------------------|-------------
@@ -17,7 +16,7 @@
 
 #### Example Request
 ```javascript
-`GET /control-panel/users/{id}/rights`
+GET /control-panel/users/5/rights
 ```
 
 #### Example Result
@@ -36,6 +35,17 @@
         "can_edit_threads": true,
         "can_lock_threads": true,
         "can_stick_threads": true
+      }
+    },
+    {
+      "type": "chat",
+      "board": "test"
+      "id": "123",
+      "rights": {
+        "can_edit_pages": true,
+        "can_delete"posts": true,
+        "can_edit_posts": true,
+        "can_ban": true
       }
     }
   ]
