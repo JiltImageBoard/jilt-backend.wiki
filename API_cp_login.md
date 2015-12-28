@@ -10,28 +10,26 @@
   Response formats: `JSON`  
 
 #### Post parameters
-
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
 | `string` | yes      | username             | Name of user
 | `string` | yes      | password             | User password
 
 
-
 #### Example Request
 ```javascript
 `POST /control-panel/login`
 {
-   "username": "admin",
-   "password": "admin",
+  "username": "admin",
+  "password": "admin",
 }
 ```
 
 #### Example Result
 ```javascript
 {
-    "errorCode": 0,
-    "errorMessage": ""  
+  "errorCode": 0,
+  "errorMessage": ""  
 }
 ```
 `Cookie: PHPSESSID={token}`
