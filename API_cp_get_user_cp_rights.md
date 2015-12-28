@@ -8,7 +8,6 @@
   Requires authentication: yes  
   Response formats: `JSON`  
   
-  
 #### Url parameters
 | type     | required | name                              | description      
 |----------|----------|-----------------------------------|-------------
@@ -17,7 +16,7 @@
 
 #### Example Request
 ```javascript
-`GET /control-panel/users/{id}/cp-rights`
+GET /control-panel/users/5/cp-rights
 ```
 
 #### Example Result
