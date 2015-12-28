@@ -9,24 +9,20 @@
   Response formats: `JSON`
 
 #### Url parameters
-
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
-| `string` | yes      | name                 | Name of new board
+| `string` | yes      | name                 | Name board to delete
 
 
 #### Example Request
 ```javascript
-DELETE /boards/
-{
-   "board_name": "b",
-}
+DELETE /boards/test
 ```
 
 #### Example Result
 ```javascript
 {
-    "errorCode": 0,
-    "errorMessage": ""  
+  "errorCode": 0,
+  "errorMessage": ""  
 }
 ```
