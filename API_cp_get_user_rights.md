@@ -39,11 +39,11 @@ GET /control-panel/users/5/rights
     },
     {
       "type": "chat",
-      "board": "test"
+      "board": "test",
       "id": "123",
       "rights": {
         "can_edit_pages": true,
-        "can_delete"posts": true,
+        "can_delete_posts": true,
         "can_edit_posts": true,
         "can_ban": true
       }
