@@ -2,20 +2,18 @@
 `PUT /boards/{board_name}`
 
 #### Description
-  Edits board replacing its settings using passed parameters
+  Edits board settings
 
 #### Resource information:  
   Requires authentication: yes  
   Response formats: `JSON`
 
 #### Url parameters
-
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
 | `string` | required | board_name           | Board name
 
 #### Put parameters
-
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
 | `string` | optional | name                 | New board name
@@ -32,17 +30,25 @@
 
 #### Example Request
 ```javascript
-PUT /boards/
+PUT /boards/test
 {
-   "board_name": "b",
-   "thread_max_posts": 501
+  "name": "test",
+  "description": "Test board",
+  "max_board_pages: 100,
+  "max_threads_on_page": 5,
+  "min_file_size": 1,
+  "max_file_size": 1000,
+  "min_image_resolution": "5000x5000",
+  "max_image_resolution": "5000x5000",
+  "max_message_length": "300",
+  "thread_max_posts": 501
 }
 ```
 
 #### Example Result
 ```javascript
 {
-    "errorCode": 0,
-    "errorMessage": ""
+  "errorCode": 0,
+  "errorMessage": ""
 }
 ```
