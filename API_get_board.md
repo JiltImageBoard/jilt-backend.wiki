@@ -8,6 +8,7 @@
   Requires authentication: no  
   Response formats: `JSON`
 
+
 #### Url parameters
 
 | type     | required           | name                 | description      
@@ -18,12 +19,10 @@
 
 #### Example Request
 ```javascript
-GET /boards/
-{
-   "board_name": "b",
-   "board_page": 2
-}
+GET /boards/test/pages/5
 ```
 
 #### Example Result
+```javascript
 //TODO
+```
