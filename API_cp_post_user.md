@@ -2,7 +2,7 @@
 `POST /control-panel/users`
 
 #### Description
-  Adds new user.
+  Adds new user
   
 #### Resource information:  
   Requires authentication: yes
