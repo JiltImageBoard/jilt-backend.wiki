@@ -18,7 +18,7 @@
 
 #### Example Request
 ```javascript
-`POST /control-panel/users`
+POST /control-panel/users
 {
   "username": "admin",
   "password": "admin",
