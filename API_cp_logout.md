@@ -6,7 +6,7 @@
   
 #### Resource information:  
   Requires authentication: yes  
-  Response formats: `JSON`  
+  Response formats: `JSON`
 
 #### Example Request
 ```javascript
