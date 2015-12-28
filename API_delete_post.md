@@ -2,36 +2,29 @@
 `DELETE /boards/{board_name}/threads/{thread_id}/posts/{post_num}`
 
 #### Description
-  Deletes post if it's added by user or he has rights for it.
+  Deletes post
   
 #### Resource information:  
-  Requires authentication: yes
+  Requires authentication: yes  
   Response formats: `JSON`
 
 #### Url parameters
-
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
-| `string` | required | board_name           | Author name
+| `string` | required | board_name           | Board name
 | `int`    | required | thread_id            | Thread id
-| `int`    | required | post number          | Post number
-
-
+| `int`    | required | post_num             | Post number
 
 
 #### Example Request
 ```javascript
-POST /boards/{board_name}/threads/{thread_id}/posts
-{
-   "board_name": "b",
-   "thread_id": "123",
-}
+DELETE /boards/test/threads/123/posts/55
 ```
 
 #### Example Result
 ```javascript
 {
-    "errorCode": 0,
-    "errorMessage": ""  
+  "errorCode": 0,
+  "errorMessage": ""  
 }
 ```
