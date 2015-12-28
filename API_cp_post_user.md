@@ -9,28 +9,27 @@
   Response formats: `JSON`  
 
 #### Post parameters
-
 | type     | required | name                              | description      
 |----------|----------|-----------------------------------|-------------
-| `string` | yes      | username                          | Old password
-| `string` | yes      | password                          | New password
-| `string` | yes      | email                             | Email
+| `string` | yes      | username                          | Username
+| `string` | yes      | password                          | User password
+| `string` | yes      | email                             | User email
 
 
 #### Example Request
 ```javascript
 `POST /control-panel/users`
 {
-   "username": "admin",
-   "password": "admin22",
-   "email": "asdasd@asd.ru"
+  "username": "admin",
+  "password": "admin",
+  "email": "admin@example.com"
 }
 ```
 
 #### Example Result
 ```javascript
 {
-    "errorCode": 0,
-    "errorMessage": ""  
+  "errorCode": 0,
+  "errorMessage": ""  
 }
 ```
