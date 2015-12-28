@@ -6,10 +6,9 @@
   
 #### Resource information:  
   Requires authentication: yes  
-  Response formats: `JSON`  
+  Response formats: `JSON`
 
 #### Post parameters
-
 | type     | required | name                              | description      
 |----------|----------|-----------------------------------|-------------
 | `string` | yes      | old_password                      | Old password
@@ -18,17 +17,17 @@
 
 #### Example Request
 ```javascript
-`POST /control-panel/resetpassword`
+POST /control-panel/resetpassword
 {
-   "odl_password": "admin",
-   "new_password": "admin22",
+  "odl_password": "admin",
+  "new_password": "admin22",
 }
 ```
 
 #### Example Result
 ```javascript
 {
-    "errorCode": 0,
-    "errorMessage": ""  
+  "errorCode": 0,
+  "errorMessage": ""  
 }
 ```
