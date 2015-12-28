@@ -9,31 +9,19 @@
   Response formats: `JSON`
 
 #### Url parameters
-
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
-| `string` | required | board_name           | Author name
+| `string` | required | board_name           | Board name
 | `int`    | required | thread_id            | Thread id
 | `int`    | required | post_num             | Post number
 
 
-
-
-
-
 #### Example Request
 ```javascript
-POST /boards/{board_name}/threads/{thread_id}/posts
-{
-   "board_name": "b",
-   "thread_id": "123",
-}
+GET /boards/test/threads/123/posts/55
 ```
 
 #### Example Result
 ```javascript
-{
-    "errorCode": 0,
-    "errorMessage": ""  
-}
+//TODO
 ```
