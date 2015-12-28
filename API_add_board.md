@@ -27,7 +27,8 @@
 ```javascript
 POST /boards/
 {
-   "name": "b"
+   "name": "test",
+   "description": "Test board"
 }
 ```
 
