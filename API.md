@@ -49,8 +49,8 @@
 * [PUT /control-panel/users/{id}/rights](API_cp_edit_user_rights) 
 
 #### Boards settings
-* [GET /control-panel/boards/{id}/settings](API_cp_get_board_settings) +
-* [PUT /control-panel /boards/{id}/settings](API_cp_put_board_settings) +
+* [GET /control-panel/boards/{id}/settings](API_cp_get_board_settings)
+* [PUT /control-panel /boards/{id}/settings](API_cp_put_board_settings)
 
 #### Bans
 * [POST /control-panel/bans](API_cp_post_bans) +
