@@ -33,9 +33,4 @@ GET /control-panel/boards/5/settings
   "default_name": "Anon",
   "is_closed": 0
 }
-,
-{
-  "errorCode": 0,
-  "errorMessage": ""  
-}
 ```
