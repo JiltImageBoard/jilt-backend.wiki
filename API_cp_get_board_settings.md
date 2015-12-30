@@ -32,6 +32,6 @@ GET /control-panel/boards/5/settings
   "max_board_pages": 100,
   "thread_max_posts": 500,
   "default_name": "Anon",
-  "is_closed": 0
+  "is_closed": false
 }
 ```
