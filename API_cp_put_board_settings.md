@@ -32,7 +32,7 @@
 
 #### Example Request
 ```javascript
-PUT /control-panel/boards/5/settings`
+PUT /control-panel/boards/5/settings
 {
   "name": "test",
   "description": "A test board",
