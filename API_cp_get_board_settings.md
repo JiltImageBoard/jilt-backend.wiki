@@ -21,6 +21,7 @@ GET /control-panel/boards/5/settings
 #### Example Result
 ```javascript
 {
+  "name": "b",
   "description": "A test board",
   "min_file_size": 1,
   "max_file_sze": 1000,
