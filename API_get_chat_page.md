@@ -18,7 +18,7 @@
 
 #### Example Request
 ```javascript
-`GET /boards/{board_name}/threads/5/pages/10`
+GET /boards/{board_name}/threads/5/pages/10
 ```
 
 #### Example Result
