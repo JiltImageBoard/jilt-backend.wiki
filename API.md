@@ -14,8 +14,8 @@
 * [DELETE /boards/{board_name}/threads/{thread_id}](API_delete_thread)
 
 #### Chats
-* [GET /boards/{board_name}/threads/{thread_id}/pages/{page_num}](API_get_chat_page)
 * [POST /boards/{board_name}/threads/{thread_id}/posts](API_add_post)
+* [GET /boards/{board_name}/threads/{thread_id}/pages/{page_num}](API_get_chat_page)
 
 ## Posts
 * [POST /boards/{board_name}/threads/{thread_id}/posts](API_add_post)
