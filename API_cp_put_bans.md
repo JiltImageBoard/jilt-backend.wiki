@@ -35,7 +35,7 @@ PUT /control-panel/bans/2
   "id": 2,
   "type": "board",
   "name": "Test name",
-  "is_strict": yes,
+  "is_strict": false,
   "banned_until": "12.12.2020",
   "reason_for_user": "Test ban #2"
 }
