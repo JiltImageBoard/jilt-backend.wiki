@@ -5,7 +5,7 @@
   Adds ban by `ip` / `ip_range` / `subnetwork` / `session` / `name` / `tripcode` / `message` / `image` / `country`. Need at least one of this options.
 
 #### Resource information:  
-  Requires authentication: no  
+  Requires authentication: yes  
   Response formats: `JSON`
 
 
