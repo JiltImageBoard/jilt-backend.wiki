@@ -9,7 +9,7 @@
   Response formats: `JSON`
 
 
-#### put parameters
+#### PUT parameters
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
 | `string` | yes      | type                 | Type of ban. Value can be `board`, `thread` or `chat`.
