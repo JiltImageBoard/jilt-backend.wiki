@@ -55,6 +55,6 @@
 #### Bans
 * [POST /control-panel/bans](API_cp_post_bans)
 * [GET /control-panel/bans](API_cp_get_bans)
-* [GET /control-panel/bans/{id}](API_cp_get_bans)
+* [GET /control-panel/bans/{id}](API_cp_get_bans_single)
 * [PUT /control-panel/bans](API_cp_put_bans)
 * [DELETE /control-panel/bans](API_cp_delete_bans)
