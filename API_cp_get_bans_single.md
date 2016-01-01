@@ -2,7 +2,7 @@
 `GET /control-panel/bans/{id}`
 
 #### Description
-  Gets bans
+  Gets ban record for id
 
 #### Resource information:  
   Requires authentication: yes  
