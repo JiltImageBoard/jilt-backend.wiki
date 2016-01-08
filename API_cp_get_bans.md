@@ -20,20 +20,20 @@ GET /control-panel/bans
   "bans":[
     {
       "id": 1,
-      "type": "board",
+      "board_id": 1
       "ip": "127.0.0.1",
-      "is_strict": false,
+      "ban_user_on_violation": false,
       "banned_until": "12.12.2016",
       "reason_for_user": "Test ban #1"
     },
     {
       "id": 2,
-      "type": "board",
-      "name": "Test name"
-      "is_strict": yes,
-      "banned_until": "12.12.2020",
+      "board_id": 5
+      "ip": "127.0.0.1",
+      "ban_user_on_violation": false,
+      "banned_until": "12.12.2016",
       "reason_for_user": "Test ban #2"
-    }
+    },
   ]
 }
 ```
