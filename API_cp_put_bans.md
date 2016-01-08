@@ -2,42 +2,40 @@
 `PUT /control-panel/bans/{id}`
 
 #### Description
-  Edits ban record
+  Edits ban record by id
 
 #### Resource information:  
   Requires authentication: yes  
   Response formats: `JSON`
 
 
-#### PUT parameters
-| type     | required | name                 | description      
-|----------|----------|----------------------|-------------
-| `string` | yes      | type                 | Type of ban. Value can be `board`, `thread` or `chat`.
-| `string` | no       | ip                   | Ip adress
-| `string` | no       | ip_range             | Ip adress range
-| `string` | no       | subnetwork           | Subnetwork
-| `string` | no       | session              | Session
-| `string` | no       | name                 | Name
-| `string` | no       | tripcode             | Tripcode
-| `string` | no       | message              | Message
-| `string` | no       | image                | Image
-| `string` | no       | country              | Country
-| `bool`   | yes      | is_strict            | If  this option true, when banned user tries to post somewhere he shouldn't he will be banned everywhere
-| `string` | yes      | banned_until         | Banned until
-| `string` | yes      | reason_for_user      | Reason for user
-| `string` | no       | reason_for_mod       | Reason for mods
+#### Put parameters
+| type     | required | name                  | description      
+|----------|----------|-----------------------|-------------
+| `int`    | optional | board_id              | Board id, on which ban will work. If not set, ban will be considered as global.
+| `int`    | optional | thread_id             | Thread id. If not set, ban will work for whole board.
+| `int`    | optional | chat_num              | Chat number. If not set, ban will work for whole thread.
+| `string` | no       | ip                    | Ip adress
+| `string` | no       | subnetwork            | Subnetwork. Can be set only if ip is not empty.
+| `string` | no       | session               | Session
+| `string` | no       | name                  | Name
+| `string` | no       | message               | Message
+| `string` | no       | files_info_id         | Banned file id
+| `string` | no       | country               | Country
+| `string` | yes      | banned_until          | Banned until
+| `string` | yes      | reason_for_user       | Reason for user
+| `string` | no       | reason_for_mod        | Reason for mods
+| `bool`   | optional | ban_user_on_violation | If true, user will be banned on attempting to post something using banned values specified here. User will be banned by his ip and session.
 
 
 #### Example Request
 ```javascript
-PUT /control-panel/bans/2
+PUT /control-panel/bans/1
 {
-  "id": 2,
-  "type": "board",
-  "name": "Test name",
-  "is_strict": false,
-  "banned_until": "12.12.2020",
-  "reason_for_user": "Test ban #2"
+  "board_id": 11,
+  "ip": "127.0.0.1",
+  "banned_until": "12.12.2016",
+  "reason_for_user": "Test"
 }
 ```
 
