@@ -2,7 +2,7 @@
 `GET /control-panel/bans/{id}`
 
 #### Description
-  Gets ban record for id
+  Gets ban record by id
 
 #### Resource information:  
   Requires authentication: yes  
@@ -23,10 +23,10 @@ GET /control-panel/bans/2
 ```javascript
 {
   "id": 2,
-  "type": "board",
-  "name": "Test name",
-  "is_strict": yes,
-  "banned_until": "12.12.2020",
+  "board_id": 2
+  "ip": "127.0.0.1",
+  "ban_user_on_violation": false,
+  "banned_until": "12.12.2016",
   "reason_for_user": "Test ban #2"
 }
 ```
