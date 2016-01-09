@@ -2,7 +2,9 @@
 `POST /control-panel/bans`
 
 #### Description
-  Adds ban by `board_id` / `thread_id` / `chat_num` / `ip` / `subnetwork` / `session` / `name` / `message` / `file` / `country`. Need at least one of this options.
+  Adds ban by `board_id` / `thread_id` / `chat_num` 
+  AND  
+  `ip` / `subnetwork` / `session` / `name` / `message` / `file` / `country`.
 
 #### Resource information:  
   Requires authentication: yes  
