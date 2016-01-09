@@ -28,8 +28,10 @@
 ```javascript
 PUT /boards/test/threads/123/posts/55
 {
+  "name": "Anon",
   "message": "Edited message",
   "subject": "Edited subject"
+  "imges": []
 }
 ```
 
