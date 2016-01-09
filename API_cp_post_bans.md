@@ -2,7 +2,7 @@
 `POST /control-panel/bans`
 
 #### Description
-  Adds ban by `ip` / `ip_range` / `subnetwork` / `session` / `name` / `message` / `file` / `country`. Need at least one of this options.
+  Adds ban by `board_id` / `thread_id` / `chat_num` / `ip` / `subnetwork` / `session` / `name` / `message` / `file` / `country`. Need at least one of this options.
 
 #### Resource information:  
   Requires authentication: yes  
@@ -14,13 +14,13 @@
 |----------|----------|-----------------------|-------------
 | `int`    | optional | board_id              | Board id, on which ban will work. If not set, ban will be considered as global.
 | `int`    | optional | thread_id             | Thread id. If not set, ban will work for whole board.
-| `int`    | optional | chat_num              | Chat number. If not set, ban will work for whole thread.
+| `int`    | optional | chat_page_num         | Chat page number. If not set, ban will work for whole thread.
 | `string` | no       | ip                    | Ip adress
 | `string` | no       | subnetwork            | Subnetwork. Can be set only if ip is not empty.
 | `string` | no       | session               | Session
 | `string` | no       | name                  | Name
 | `string` | no       | message               | Message
-| `string` | no       | files_info_id         | Banned file id
+| `string` | no       | file                  | Banned file id
 | `string` | no       | country               | Country
 | `string` | yes      | banned_until          | Banned until
 | `string` | yes      | reason_for_user       | Reason for user
