@@ -1,5 +1,5 @@
 #### Resource URL
-`GET /boards/{board_name}/pages/{page_num}`
+`GET /boards/{name}/pages/{page_num}`
 
 #### Description
   Gets threads from the board 
@@ -12,7 +12,7 @@
 #### Url parameters
 | type     | required           | name                 | description      
 |----------|--------------------|----------------------|-------------
-| `string` | yes                | board_name           | Name of board
+| `string` | yes                | name                 | Name of board
 | `int`    | default:0          | page_num             | Page number
 
 
