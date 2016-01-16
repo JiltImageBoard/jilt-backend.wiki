@@ -9,19 +9,19 @@
 * [DELETE /boards/{board_name}](API_delete_board)
 
 ## Threads
-* [POST /boards/{board_name}/threads](API_add_thread)
-* [GET /boards/{board_name}/threads/{thread_id}](API_get_thread)
-* [PUT /boards/{board_name}/threads/{thread_id}](API_edit_thread)
-* [DELETE /boards/{board_name}/threads/{thread_id}](API_delete_thread)
+* [POST /boards/{name}/threads](API_add_thread)
+* [GET /boards/{name}/threads/{thread_num}](API_get_thread)
+* [PUT /boards/{name}/threads/{thread_num}](API_edit_thread)
+* [DELETE /boards/{name}/threads/{thread_num}](API_delete_thread)
 
 #### Chats
-* [GET /boards/{board_name}/threads/{thread_id}/pages/{page_num}](API_get_chat_page)
+* [GET /boards/{name}/threads/{thread_num}/pages/{page_num}](API_get_chat_page)
 
 ## Posts
-* [POST /boards/{board_name}/threads/{thread_id}/posts](API_add_post)
-* [GET /boards/{board_name}/threads/{thread_id}/posts/{post_num}](API_get_post)
-* [PUT /boards/{board_name}/threads/{thread_id}/posts/{post_num}](API_edit_post)
-* [DELETE /boards/{board_name}/threads/{thread_id}/posts/{post_num}](API_delete_post)
+* [POST /boards/{name}/threads/{thread_num}/posts](API_add_post)
+* [GET /boards/{name}/threads/{thread_num}/posts/{post_num}](API_get_post)
+* [PUT /boards/{name}/threads/{thread_num}/posts/{post_num}](API_edit_post)
+* [DELETE /boards/{name}/threads/{thread_num}/posts/{post_num}](API_delete_post)
 
 
 
