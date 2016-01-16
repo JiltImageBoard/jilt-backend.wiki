@@ -1,5 +1,5 @@
 #### Resource URL
-`POST /boards/{board_name}/threads`
+`POST /boards/{name}/threads`
 
 #### Description
   Adds thread to specific board. Needs at least one image or message
@@ -11,7 +11,7 @@
 #### Url parameters
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
-| `string` | required | board_name           | Board name
+| `string` | required | name                 | Name of board
 
 #### Post parameters
 | type     | required | name                 | description      
