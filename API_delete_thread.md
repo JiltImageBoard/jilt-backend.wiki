@@ -1,8 +1,8 @@
 #### Resource URL
-`DELETE /boards/{board_name}/threads/{thread_id}`
+`DELETE /boards/{name}/threads/{thread_num}`
 
 #### Description
-  Deletes thread by thread id and board name 
+  Deletes thread by thread number and board name 
   
 #### Resource information:  
   Requires authentication: yes  
@@ -11,8 +11,8 @@
 #### Url parameters
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
-| `string` | optional | board_name           | board name
-| `string` | optional | thread_id            | thread id
+| `string` | optional | name                 | Board name
+| `string` | optional | thread_nm            | Thread number
 
 
 #### Example Request
