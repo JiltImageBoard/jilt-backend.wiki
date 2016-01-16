@@ -1,5 +1,5 @@
 #### Resource URL
-`DELETE /boards/{board_name}/threads/{thread_id}/posts/{post_num}`
+`DELETE /boards/{name}/threads/{thread_num}/posts/{post_num}`
 
 #### Description
   Deletes post
@@ -11,8 +11,8 @@
 #### Url parameters
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
-| `string` | required | board_name           | Board name
-| `int`    | required | thread_id            | Thread id
+| `string` | required | name                 | Board name
+| `int`    | required | thread_num           | Thread number
 | `int`    | required | post_num             | Post number
 
 
