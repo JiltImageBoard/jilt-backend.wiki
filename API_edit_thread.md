@@ -1,5 +1,5 @@
 #### Resource URL
-`PUT /boards/{board_name}/threads/{thread_id}`
+`PUT /boards/{name}/threads/{thread_num}`
 
 #### Description
   Edits thread if editor authorized or thread is posted by editor.
@@ -11,8 +11,8 @@
 #### Url parameters
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
-| `string` | required | board_name           | Board name
-| `int`    | required | thread_id            | Thread id
+| `string` | required | name                 | Name of board
+| `int`    | required | thread_num           | Thread number
 
 #### Put parameters
 | type     | required | name                 | description      
