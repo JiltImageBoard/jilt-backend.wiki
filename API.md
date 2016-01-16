@@ -3,8 +3,8 @@
 
 ## Boards
 * [POST /boards/](API_add_board)
-* [GET /boards/{board_name}/pages/{page_num}](API_get_board)
-* [PUT boards/{id}/settings](API_cp_put_board_settings)
+* [GET /boards/{name}/pages/{page_num}](API_get_board)
+* [PUT /boards/{name}](API_cp_put_board_settings)
 * [GET boards/{id}/settings](API_cp_get_board_settings)
 * [DELETE /boards/{board_name}](API_delete_board)
 
