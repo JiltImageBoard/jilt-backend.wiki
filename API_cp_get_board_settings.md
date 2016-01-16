@@ -1,5 +1,5 @@
 #### Resource URL
-`GET /control-panel/boards/{id}/settings`
+`GET boards/{name}`
 
 #### Description
   Gets board settings
@@ -11,12 +11,12 @@
 #### Url parameters
 | type     | required | name                              | description      
 |----------|----------|-----------------------------------|-------------
-| `int`    | yes      | id                                | Id
+| `int`    | yes      | name                              | Name of board
 
 
 #### Example Request
 ```javascript
-GET /control-panel/boards/5/settings
+GET /control-panel/boards/test
 ```
 #### Example Result
 ```javascript
