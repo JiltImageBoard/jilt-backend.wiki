@@ -1,8 +1,8 @@
 #### Resource URL
-`GET /boards/{board_name}/threads/{thread_id}/posts/{post_num}`
+`GET /boards/{name}/threads/{thread_num}/posts/{post_num}`
 
 #### Description
-  Gets post by board name, thread id and post number
+  Gets post by board name, thread number and post number
   
 #### Resource information:  
   Requires authentication: no  
@@ -11,8 +11,8 @@
 #### Url parameters
 | type     | required | name                 | description      
 |----------|----------|----------------------|-------------
-| `string` | required | board_name           | Board name
-| `int`    | required | thread_id            | Thread id
+| `string` | required | name                 | Board name
+| `int`    | required | thread_num           | Thread number
 | `int`    | required | post_num             | Post number
 
 
