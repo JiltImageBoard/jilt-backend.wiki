@@ -16,7 +16,7 @@
 
 #### Example Request
 ```javascript
-GET /control-panel/boards/test
+GET /boards/test
 ```
 #### Example Result
 ```javascript
