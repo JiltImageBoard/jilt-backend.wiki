@@ -1,5 +1,5 @@
 #### Resource URL
-`PUT /control-panel /boards/{id}/settings`
+`PUT /boards/{name}`
 
 #### Description
   Edits board settings
@@ -11,7 +11,7 @@
 #### Url parameters
 | type     | required | name                              | description      
 |----------|----------|-----------------------------------|-------------
-| `int`    | yes      | id                                | Id
+| `int`    | yes      | name                              | Name of board
 
 #### Put parameters
 | type     | required           | name                 | description      
@@ -32,7 +32,7 @@
 
 #### Example Request
 ```javascript
-PUT /control-panel/boards/5/settings
+PUT /control-panel/boards/test/
 {
   "name": "test",
   "description": "A test board",
