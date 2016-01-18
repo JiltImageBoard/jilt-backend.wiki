@@ -1,5 +1,5 @@
 #### Resource URL
-`POST /control-panel/logout`
+`POST /api/control-panel/logout`
 
 #### Description
   Clearing auth data for current session
