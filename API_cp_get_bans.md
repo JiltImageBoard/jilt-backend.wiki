@@ -1,5 +1,5 @@
 #### Resource URL
-`GET /control-panel/bans`
+`GET /api/control-panel/bans`
 
 #### Description
   Gets bans
