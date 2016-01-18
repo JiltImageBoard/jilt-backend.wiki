@@ -1,5 +1,5 @@
 #### Resource URL
-`DELETE /boards/{name}/threads/{thread_num}`
+`DELETE /api/boards/{name}/threads/{thread_num}`
 
 #### Description
   Deletes thread by thread number and board name 
