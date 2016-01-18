@@ -1,5 +1,5 @@
 #### Resource URL
-`GET /boards/{name}/threads/{thread_num}/pages/{page_num}`
+`GET /api/boards/{name}/threads/{thread_num}/pages/{page_num}`
 
 #### Description
   Gets posts from chat page by it's number, thread number and board name
