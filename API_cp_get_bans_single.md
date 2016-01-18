@@ -1,5 +1,5 @@
 #### Resource URL
-`GET /control-panel/bans/{id}`
+`GET /api/control-panel/bans/{id}`
 
 #### Description
   Gets ban record by id
