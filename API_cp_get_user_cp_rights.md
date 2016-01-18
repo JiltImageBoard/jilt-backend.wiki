@@ -1,5 +1,5 @@
 #### Resource URL
-`GET /control-panel/users/{id}/cp-rights`
+`GET /api/control-panel/users/{id}/cp-rights`
 
 #### Description
   Gets user rights for control panel.
