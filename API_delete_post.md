@@ -1,5 +1,5 @@
 #### Resource URL
-`DELETE /boards/{name}/threads/{thread_num}/posts/{post_num}`
+`DELETE /api/boards/{name}/threads/{thread_num}/posts/{post_num}`
 
 #### Description
   Deletes post
