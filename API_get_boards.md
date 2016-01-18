@@ -20,11 +20,11 @@ GET /boards/
   "boards": [
     {
       "name": "b",
-      "description: "Board #1"
+      "description": "Board #1"
     },
     {
       "name": "test",
-      "description: "Board #2"
+      "description": "Board #2"
     }
   ]
 }
