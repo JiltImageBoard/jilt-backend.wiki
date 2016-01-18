@@ -1,5 +1,5 @@
 #### Resource URL
-`GET /control-panel/users/{id}`
+`GET /api/control-panel/users/{id}`
 
 #### Description
   Gets user by id
