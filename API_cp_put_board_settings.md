@@ -16,18 +16,18 @@
 #### Put parameters
 | type     | required           | name                 | description      
 |----------|--------------------|----------------------|-------------
-| `string` | optional           | name                 | Name of new board
-| `string` | optional           | description          | Description of a new board
-| `int`    | optional           | min_file_size        | Min file size in bytes
-| `int`    | optional           | max_file_size        | Max file size in bytes 
-| `string` | optional           | min_image_resolution | Min image resolution in format {width}x{height}
-| `string` | optional           | max_image_resolution | Max image resolution in format {width}x{height}
-| `int`    | optional           | max_message_length   | Max count of chars for message 
-| `int`    | optional           | max_threads_on_page  | Max number of threads that board page can contain
-| `int`    | optional           | max_board_pages      | Max number of pages that board can contain
-| `string` | optional           | thread_max_posts     | Max count of posts that thread on that board can contain
-| `string` | optional           | default_name         | Default name
-| `bool`   | optional           | is_closed            | Is board closed
+| `string` | yes                | name                 | Name of new board
+| `string` | yes                | description          | Description of a new board
+| `int`    | yes                | min_file_size        | Min file size in bytes
+| `int`    | yes                | max_file_size        | Max file size in bytes 
+| `string` | yes                | min_image_resolution | Min image resolution in format {width}x{height}
+| `string` | yes                | max_image_resolution | Max image resolution in format {width}x{height}
+| `int`    | yes                | max_message_length   | Max count of chars for message 
+| `int`    | yes                | max_threads_on_page  | Max number of threads that board page can contain
+| `int`    | yes                | max_board_pages      | Max number of pages that board can contain
+| `string` | yes                | thread_max_posts     | Max count of posts that thread on that board can contain
+| `string` | yes                | default_name         | Default name
+| `bool`   | yes                | is_closed            | Is board closed
 
 
 #### Example Request
