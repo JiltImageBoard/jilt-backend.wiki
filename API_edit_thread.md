@@ -1,5 +1,5 @@
 #### Resource URL
-`PUT /boards/{name}/threads/{thread_num}`
+`PUT /api/boards/{name}/threads/{thread_num}`
 
 #### Description
   Edits thread if editor authorized or thread is posted by editor.
