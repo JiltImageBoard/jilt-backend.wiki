@@ -1,5 +1,5 @@
 #### Resource URL
-`GET /boards/{name}/threads/{thread_id}`
+`GET /api/boards/{name}/threads/{thread_id}`
 
 #### Description
   Gets thread by id and board name
