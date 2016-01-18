@@ -1,5 +1,5 @@
 #### Resource URL
-`PUT /control-panel/bans/{id}`
+`PUT /api/control-panel/bans/{id}`
 
 #### Description
   Edits ban record by id
