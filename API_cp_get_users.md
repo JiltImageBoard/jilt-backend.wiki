@@ -1,5 +1,5 @@
 #### Resource URL
-`GET /control-panel/users`
+`GET /api/control-panel/users`
 
 #### Description
   Gets user list
