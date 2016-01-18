@@ -1,5 +1,5 @@
 #### Resource URL
-`GET boards/{name}`
+`GET /api/boards/{name}`
 
 #### Description
   Gets board settings
