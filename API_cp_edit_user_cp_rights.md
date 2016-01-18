@@ -1,5 +1,5 @@
 #### Resource URL
-`PUT /control-panel/users/{id}/cp-rights`
+`PUT /api/control-panel/users/{id}/cp-rights`
 
 #### Description
   Edits user rights for control panel.
