@@ -1,5 +1,5 @@
 #### Resource URL
-`POST /boards/`
+`POST /api/boards/`
 
 #### Description
   Adds new board
