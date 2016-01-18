@@ -3,6 +3,7 @@
 
 ## Boards
 * [POST /api/boards/](API_add_board)
+* [GET /api/boards/](API_get_boards)
 * [GET /api/boards/{name}/pages/{page_num}](API_get_board)
 * [PUT /api/boards/{name}](API_cp_put_board_settings)
 * [GET /api/boards/{name}](API_cp_get_board_settings)
