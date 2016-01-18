@@ -1,5 +1,5 @@
 #### Resource URL
-`GET /boards/{name}/pages/{page_num}`
+`GET /api/boards/{name}/pages/{page_num}`
 
 #### Description
   Gets threads from the board 
