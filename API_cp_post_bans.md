@@ -1,5 +1,5 @@
 #### Resource URL
-`POST /control-panel/bans`
+`POST /api/control-panel/bans`
 
 #### Description
   Adds ban by `board_id` / `thread_id` / `chat_num`  
