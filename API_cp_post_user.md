@@ -1,5 +1,5 @@
 #### Resource URL
-`POST /control-panel/users`
+`POST /api/control-panel/users`
 
 #### Description
   Adds new user
