@@ -1,5 +1,5 @@
 #### Resource URL
-`GET /control-panel/users/{id}/rights`
+`GET /api/control-panel/users/{id}/rights`
 
 #### Description
   Gets user rights for board.
