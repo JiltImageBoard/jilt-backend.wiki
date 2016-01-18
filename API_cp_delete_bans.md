@@ -1,5 +1,5 @@
 #### Resource URL
-`DELETE /control-panel/bans/{id}`
+`DELETE /api/control-panel/bans/{id}`
 
 #### Description
   Deletes ban record
