@@ -1,5 +1,5 @@
 #### Resource URL
-`POST /control-panel/login`
+`POST /api/control-panel/login`
 
 #### Description
   Tries to authenticate using specified post data.
