@@ -1,5 +1,5 @@
 #### Resource URL
-`PUT /control-panel/users/{id}`
+`PUT /api/control-panel/users/{id}`
 
 #### Description
   Edits user.
