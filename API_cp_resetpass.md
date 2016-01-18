@@ -1,5 +1,5 @@
 #### Resource URL
-`POST /control-panel/resetpassword`
+`POST /api/control-panel/resetpassword`
 
 #### Description
   Resets password.
