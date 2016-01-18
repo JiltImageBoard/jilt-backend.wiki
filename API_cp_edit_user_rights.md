@@ -1,5 +1,5 @@
 #### Resource URL
-`PUT /control-panel/users/{id}/rights`
+`PUT /api/control-panel/users/{id}/rights`
 
 #### Description
   Edits user rights for board
