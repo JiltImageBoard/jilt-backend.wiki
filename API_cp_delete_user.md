@@ -1,5 +1,5 @@
 #### Resource URL
-`DELETE /control-panel/users/{id}`
+`DELETE /api/control-panel/users/{id}`
 
 #### Description
   Deletes user.
