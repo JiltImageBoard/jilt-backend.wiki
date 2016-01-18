@@ -1,5 +1,5 @@
 #### Resource URL
-`POST /boards/{name}/threads`
+`POST /api/boards/{name}/threads`
 
 #### Description
   Adds thread to specific board. Needs at least one image or message
