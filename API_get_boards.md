@@ -11,7 +11,7 @@
 
 #### Example Request
 ```javascript
-GET /boards/
+GET /api/boards/
 ```
 
 #### Example Result
