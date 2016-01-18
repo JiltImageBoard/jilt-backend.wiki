@@ -1,5 +1,5 @@
 #### Resource URL
-`GET /boards/{name}/threads/{thread_num}/posts/{post_num}`
+`GET /api/boards/{name}/threads/{thread_num}/posts/{post_num}`
 
 #### Description
   Gets post by board name, thread number and post number
