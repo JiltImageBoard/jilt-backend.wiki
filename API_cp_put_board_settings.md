@@ -1,5 +1,5 @@
 #### Resource URL
-`PUT /boards/{name}`
+`PUT /api/boards/{name}`
 
 #### Description
   Edits board settings
