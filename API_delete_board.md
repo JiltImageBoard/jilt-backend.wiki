@@ -1,5 +1,5 @@
 #### Resource URL
-`DELETE /boards/{board_name}`
+`DELETE /api//boards/{board_name}`
 
 #### Description
   Deletes board by board name
