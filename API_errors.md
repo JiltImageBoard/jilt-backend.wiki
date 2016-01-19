@@ -1,7 +1,7 @@
 #### errorCode
 type: `int`  
 `0` - Success  
-`1` - Auth Required 
+`1` - Auth Required  
 `2` - Not allowed  
 `3` - Banned  
 `4` - Resource not found  
