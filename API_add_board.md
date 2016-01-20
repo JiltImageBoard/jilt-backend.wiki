@@ -20,7 +20,7 @@
 | `string` | default: 1x1       | min_image_resolution | Min image resolution in format {width}x{height}
 | `string` | default: 5000x5000 | max_image_resolution | Max image resolution in format {width}x{height}
 | `int`    | default: 30000     | max_message_length   | Max count of chars for message 
-| `string` | default: 500       | thread_max_posts     | Max count of posts that thread on that board can contain
+| `int`    | default: 500       | thread_max_posts     | Max count of posts that thread on that board can contain
 
 #### Example Request
 ```javascript
