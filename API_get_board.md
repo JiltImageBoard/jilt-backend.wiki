@@ -18,10 +18,10 @@
 
 #### Example Request
 ```javascript
-GET /boards/test/pages/5
+GET /boards/test/pages/1
 ```
 
 #### Example Result
-```javascript
+```
 //TODO
 ```
