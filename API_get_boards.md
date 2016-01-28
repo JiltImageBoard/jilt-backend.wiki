@@ -15,17 +15,16 @@ GET /api/boards/
 ```
 
 #### Example Result
-```javascript
-{
-  "boards": [
-    {
-      "name": "b",
-      "description": "Board #1"
-    },
-    {
-      "name": "test",
-      "description": "Board #2"
-    }
-  ]
-}
+```
+HTTP/1.1 200 OK
+[{
+	"name": "test2",
+	"description": "test3"
+}, {
+	"name": "test3",
+	"description": "test3"
+},{
+	"name": "test",
+	"description": "Test board"
+}]
 ```
