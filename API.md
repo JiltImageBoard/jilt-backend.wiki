@@ -1,12 +1,3 @@
-## Threads
-* [POST /api/boards/{name}/threads](API_add_thread)
-* [GET /api/boards/{name}/threads/{thread_num}](API_get_thread)
-* [PUT /api/boards/{name}/threads/{thread_num}](API_edit_thread)
-* [DELETE /api/boards/{name}/threads/{thread_num}](API_delete_thread)
-
-#### Chats
-* [GET /api/boards/{name}/threads/{thread_num}/pages/{page_num}](API_get_chat_page)
-
 ## Posts
 * [POST /api/boards/{name}/threads/{thread_num}/posts](API_add_post)
 * [GET /api/boards/{name}/threads/{thread_num}/posts/{post_num}](API_get_post)
