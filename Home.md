@@ -1,5 +1,5 @@
 ##API  
-[Public API](../../blob/master/docs/wiki/api/home.md)  
+[API Documentation](../../blob/master/docs/wiki/api/home.md)  
 
 ##Database tables
-[Detailed description of tables](tables/)
+[Description of tables](../../blob/master/docs/wiki/database/home.md) 
