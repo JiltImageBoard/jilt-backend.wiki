@@ -1,14 +1,3 @@
-## Response errors
-* [Errors](API_errors)
-
-## Boards
-* [POST /api/boards/](API_add_board)
-* [GET /api/boards/](API_get_boards)
-* [GET /api/boards/{name}/pages/{page_num}](API_get_board)
-* [GET /api/boards/{name}](API_cp_get_board_settings)
-* [PUT /api/boards/{name}](API_cp_put_board_settings)
-* [DELETE /api/boards/{board_name}](API_delete_board)
-
 ## Threads
 * [POST /api/boards/{name}/threads](API_add_thread)
 * [GET /api/boards/{name}/threads/{thread_num}](API_get_thread)
