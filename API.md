@@ -1,11 +1,3 @@
-## Control panel
-
-#### Authentication
-* [POST /api/control-panel/login](API_cp_login)
-* [POST /api/control-panel/logout](API_cp_logout)
-* [POST /api/control-panel/resetpassword](API_cp_resetpass)
-
-
 #### Users
 * [POST /api/control-panel/users](API_cp_post_user)
 * [GET /api/control-panel/users](API_cp_get_users)
