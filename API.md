@@ -1,13 +1,3 @@
-#### Users
-* [POST /api/control-panel/users](API_cp_post_user)
-* [GET /api/control-panel/users](API_cp_get_users)
-* [GET /api/control-panel/users/{id}](API_cp_get_user)
-* [PUT /api/control-panel/users/{id}](API_cp_edit_user)
-* [DELETE /api/control-panel/users/{id}](API_cp_delete_user)
-* [GET /api/control-panel/users/{id}/cp-rights](API_cp_get_user_cp_rights)
-* [PUT /api/control-panel/users/{id}/cp-rights](API_cp_edit_user_cp_rights)
-
-
 #### Board and chat rights
 * [GET /api/control-panel/users/{id}/rights](API_cp_get_user_rights)
 * [PUT /api/control-panel/users/{id}/rights](API_cp_edit_user_rights) 
