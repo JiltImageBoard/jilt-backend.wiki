@@ -1,12 +1,3 @@
-## Posts
-* [POST /api/boards/{name}/threads/{thread_num}/posts](API_add_post)
-* [GET /api/boards/{name}/threads/{thread_num}/posts/{post_num}](API_get_post)
-* [PUT /api/boards/{name}/threads/{thread_num}/posts/{post_num}](API_edit_post)
-* [DELETE /api/boards/{name}/threads/{thread_num}/posts/{post_num}](API_delete_post)
-
-
-
-
 ## Control panel
 
 #### Authentication
