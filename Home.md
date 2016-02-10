@@ -1,5 +1,5 @@
 ##API  
-[Public API](api/)  
+[Public API](/docs/wiki/api)  
 
 ##Database tables
 [Detailed description of tables](tables/)
