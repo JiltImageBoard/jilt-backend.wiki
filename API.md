@@ -1,7 +1,3 @@
-#### Board and chat rights
-* [GET /api/control-panel/users/{id}/rights](API_cp_get_user_rights)
-* [PUT /api/control-panel/users/{id}/rights](API_cp_edit_user_rights) 
-
 
 #### Bans
 * [POST /api/control-panel/bans](API_cp_post_bans)
